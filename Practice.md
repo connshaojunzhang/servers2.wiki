@@ -21,9 +21,8 @@
 
 ### 5.Write a script that records the size (disk usage) of a growing directory and log the result every hour.
 
-* `#!/usr/bin/bash
-* while ture;do
-* 	echo $(date +%F%n%T) >> logfile.log
-* 	echo $(du -sh /mnt/datax) >> logfile.log #du -sh to see the usage
-* 	sleep 1h #(how long time to run this loop again)
-* done`
+`#!/usr/bin/bash
+while ture;do
+ 	echo $(date +%F%n%T) >> logfile.log
+	echo $(du -sh /mnt/datax) >> logfile.log #du -sh to see the usage
+done`

@@ -8,7 +8,7 @@
 
 ### 2. Calculate how many columns are there in a table and print the result and the third column of the table into a local text file.
 
-* `cat myfile | awk 'NR==1{print NF,}' >> report.txt`
+* `cat myfile | awk 'NR==1{print NF,$3}' >> report.txt`
 
 ### 3.Print the odd lines that contain a string pattern “those” of a text file into another local text file.
 * `awk 'NR%2==0' myfile | grep those >> report.txt` or

@@ -1,5 +1,5 @@
 ### 1. Copy files/directories to/from a remote server.
-* a. copy files from a remote server to locate
+* a. copy files from a remote server to a local compu.
 * `scp username@IP_of_server:/path/of/yourfile /path/of/your/folder/to/put/yourfile` (may need your password)
 * b. copy files from local machine to server
 * `scp path/of/yourfile username@IP_of_server:/path/of/folder/to/put/yourfile` (may need your password)

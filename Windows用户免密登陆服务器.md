@@ -10,7 +10,8 @@ VScode: https://code.visualstudio.com/
 
 * Then, you can open the folder management tools of VScode, and change the directory to your `user\.ssh` folder.
 
-![image](https://github.com/connshaojunzhang/servers2/assets/81850060/a602f0d5-aab4-4e13-8b28-fe70f9fb8f58)
+![image](https://github.com/connshaojunzhang/servers2/assets/81850060/4ae24a27-b879-4481-bb88-a28a2f0af96d)
+
 
 * Specifically, using the folder management tool of VScode, you can open your user folder(your computer user name), then you can type `\.ssh`, after your username and then press "Open", to enter your `.ssh` folder, in which the `id_rsa` and `id_ras.pub` files have been saved in.
 

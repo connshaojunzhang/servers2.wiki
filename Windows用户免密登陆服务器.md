@@ -1,4 +1,4 @@
-## Windows用户如何使用vscode实现免密登陆？How can Windwos user use vscode to log in a server secretly. 
+## Windows用户如何使用vscode实现免密登陆？How can Windwos users use vscode to log in a server secretly. 
 * 为了账号安全，推荐同学们采用密钥方式进行免密登陆。
 ### Step1 Install a VScode software as administrator.
 VScode: https://code.visualstudio.com/
